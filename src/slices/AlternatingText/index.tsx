@@ -287,7 +287,7 @@ const AlternatingText = ({ slice }: AlternatingTextProps): JSX.Element => {
 
               {/* Tasting Notes */}
               <p className="mt-4 rounded-xl border border-sky-100 bg-sky-50/80 p-3.5 text-sm font-medium italic text-sky-900/80">
-                "{activeCan.tagline}"
+                &quot;{activeCan.tagline}&quot;
               </p>
 
               {/* Stat Bars */}
